@@ -1,0 +1,5 @@
+opencv-python>=4.8
+numpy>=1.24,<2
+mediapipe==0.10.14
+SpeechRecognition>=3.10
+PyAudio>=0.2.14
